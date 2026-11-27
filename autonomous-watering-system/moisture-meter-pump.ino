@@ -1,6 +1,6 @@
 #include <ezButton.h>
 
-ezButton button(9);  // create ezButton object that attach to pin 7;
+ezButton button(9); // create ezButton object that attach to pin 7;
 
 int RELAY_1_CTRL_SIGNAL_PIN = 2;
 int TARGET_MOISTURE = 350;
